@@ -44,10 +44,9 @@
         <p class="lede">Business student at Cal Poly, graduating May 2028. I build AI tools that solve slow, manual problems. Looking for a Summer 2027 internship in sales, finance or business.</p>
         <p class="facts">B.S. Business Administration, Finance concentration · Economics minor · Dean's List · 3.5 GPA</p>
         <div class="actions">
-          <a class="btn btn-primary" href="#compass">See COMPASS</a>
-          <a class="btn" href="assets/jaiden-crow-resume.pdf" target="_blank" rel="noopener">Resume<span class="sr"> (PDF, opens in a new tab)</span></a>
-          <a class="btn" href="https://www.linkedin.com/in/jaiden-crow" target="_blank" rel="noopener">LinkedIn<span class="sr"> (opens in a new tab)</span></a>
-          <a class="btn" href="mailto:crowjaiden@gmail.com">Email</a>
+          <a class="btn btn-primary" href="#projects">See my projects</a>
+          <a class="btn" href="assets/jaiden-crow-resume.pdf" target="_blank" rel="noopener">Resume (PDF)<span class="sr"> opens in a new tab</span></a>
+          <span class="quiet-links"><a href="https://www.linkedin.com/in/jaiden-crow" target="_blank" rel="noopener">LinkedIn<span class="sr"> (opens in a new tab)</span></a><a href="mailto:crowjaiden@gmail.com">Email</a></span>
         </div>
       </div>
       <svg class="ridge" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true" focusable="false">
@@ -79,11 +78,14 @@
               <ol class="steps"><li>Add companies by name or website.</li><li>COMPASS checks 26 free public sources on each one and keeps only events it can verify.</li><li>You get a ranked list with a priority score out of 100, the reasons, and a drafted first message.</li></ol>
               <h4>My role</h4>
               <p>I designed it and built it with Claude Code. It started as a tool for my own internship networking, then I rebuilt it for salespeople.</p>
-              <h4>What I learned</h4>
-              <p>A score is only useful if people can check it, so every point shows its source.</p>
               <h4>Limits</h4>
               <p>The score ranks accounts. It doesn't predict who will buy. COMPASS drafts messages but never sends them.</p>
 
+              <details class="more">
+                <summary>What I learned</summary>
+              <h4>What I learned</h4>
+              <p>A score is only useful if people can check it, so each point is marked as observed (with a link to its source), inferred, or unknown.</p>
+              </details>
             </div>
           </div>
         </article>
@@ -104,14 +106,17 @@
               <ol class="steps"><li>Enter a property, import a file or paste listing text.</li><li>Review every assumption. Each one says where it came from.</li><li>See monthly cash flow, the rent needed to break even, a downside case and an Excel workbook.</li></ol>
               <h4>My role</h4>
               <p>My brother started looking for his first property, so I designed Breakline to help him and built it with Claude Code.</p>
+              <details class="more">
+                <summary>What I learned</summary>
               <h4>What I learned</h4>
               <p>A missing number should stay missing. Turning it into $0 makes a bad deal look good.</p>
 
+              </details>
             </div>
           </div>
         </article>
         <article class="project" id="market-lens" aria-labelledby="ml-title">
-          <figure class="shot"><img src="assets/market-lens.jpg" width="1229" height="539" loading="lazy" decoding="async" alt="Market Lens demo page for Harbor Peak Robotics, a fictional company, with a banner saying the data is made up, a price chart, key numbers and a Capitol Trail score."><figcaption>The Market Lens demo with a fictional sample company.</figcaption></figure>
+          <figure class="shot"><img src="assets/market-lens.jpg" width="1229" height="539" loading="lazy" decoding="async" alt="Market Lens demo page for Harbor Peak Robotics, a fictional company, with a banner saying the data is made up, a price chart, key numbers and a Capital Trail score."><figcaption>The Market Lens demo with a fictional sample company.</figcaption></figure>
           <div class="p-grid">
             <div class="p-side">
               <p class="tags"><span class="status">Early prototype</span><span class="tag">Research tool · sample data</span></p>
@@ -124,12 +129,15 @@
               <h4>The problem</h4>
               <p>Company filings, news and congressional stock disclosures live on different sites.</p>
               <h4>How it works</h4>
-              <ol class="steps"><li>Search a company or ticker.</li><li>Read a brief where every claim links to its source, plus congressional disclosures.</li><li>Check a trade idea against simple rules, and practice with simulated trades only.</li></ol>
+              <ol class="steps"><li>Search a company or ticker.</li><li>Read a brief where each claim is labeled as a sourced fact or an interpretation, with links to the evidence, plus congressional disclosures in the Capital Trail section.</li><li>Check a trade idea against simple rules, and practice with simulated trades only.</li></ol>
               <h4>My role</h4>
-              <p>I was curious how AI could help with investing. I designed it and built it with Claude Code by joining two of my earlier projects, Capitol Trail and Trading Command Center.</p>
+              <p>I was curious how AI could help with investing. I designed it and built it with Claude Code by joining two of my earlier projects, Capital Trail and Trading Command Center.</p>
+              <details class="more">
+                <summary>What I learned</summary>
               <h4>What I learned</h4>
               <p>AI is most useful when it shows its sources and separates facts from opinions.</p>
 
+              </details>
             </div>
           </div>
         </article>
@@ -150,9 +158,12 @@
               <ol class="steps"><li>Nine AI agents spot trends, write a one-page plan and draft scripts.</li><li>People approve the plan, pick a script and approve the cost.</li><li>The agents check every clip and write captions. A person posts. The agents never do.</li></ol>
               <h4>My role</h4>
               <p>I built the crew with my teammate Thomas Griffin, using Claude Code. Most agents are still prototypes.</p>
+              <details class="more">
+                <summary>What I learned</summary>
               <h4>What I learned</h4>
               <p>Putting people at the approval steps keeps AI fast without letting it spend money or post on its own.</p>
 
+              </details>
             </div>
           </div>
         </article>
@@ -160,7 +171,7 @@
           <figure class="shot"><img src="assets/daily-dashboard.jpg" width="1229" height="539" loading="lazy" decoding="async" alt="Daily Dashboard demo home screen for a fictional person, Alex: the next event with a countdown, an assistant's one-line read on the day, and today's tasks and habits."><figcaption>The Daily Dashboard demo with sample data for a fictional person.</figcaption></figure>
           <div class="p-grid">
             <div class="p-side">
-              <p class="tags"><span class="status">Daily use</span><span class="tag">Demo · sample data</span></p>
+              <p class="tags"><span class="status">Working prototype</span><span class="tag">Demo · sample data</span></p>
               <h3 id="dash-title">Daily Dashboard</h3>
               <p class="tagline">My calendar, habits, goals, health and money on one screen.</p>
               <a class="btn btn-primary" href="demos/daily-dashboard.html" target="_blank" rel="noopener">Try the Daily Dashboard demo<span class="sr"> (opens in a new tab)</span></a>
@@ -172,9 +183,12 @@
               <h4>How it works</h4>
               <ol class="steps"><li>It opens when I log in and shows what's next, with a countdown.</li><li>Goals and weekly targets show whether I'm on pace: green, amber or red.</li><li>I tell its assistant what I did in plain words, and it logs it.</li></ol>
               <h4>My role</h4>
-              <p>I wanted to be more productive and organized, so I designed it and built it with Claude Code. I use it every day.</p>
+              <p>I wanted to be more productive and organized, so I designed it and built it with Claude Code.</p>
+              <details class="more">
+                <summary>What I learned</summary>
               <h4>What I learned</h4>
               <p>An assistant should only say it did something when it actually did it.</p>
+              </details>
             </div>
           </div>
         </article>
@@ -193,7 +207,7 @@
             <svg class="icon sm" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M16 14c0-5 3.5-8 8-8s8 3 8 8"/><rect x="11" y="14" width="26" height="28" rx="6"/><path d="M17 26h14v9H17z"/><path d="M11 22H7v14h4M37 22h4v14h-4"/></svg>
             About me
           </h2>
-          <p>I'm Jaiden, a business student from Hermosa Beach, CA. I've spent several years in restaurants and customer-facing jobs, which taught me to stay calm, listen and figure out what people need. I'm a people person, not an engineer, so I use AI tools to fix slow, manual problems I run into.</p>
+          <p>I'm Jaiden, a business student from Hermosa Beach, CA. I've spent several years in restaurants and customer-facing roles, where I learned to listen, stay calm and figure out what people need. I bring that same curiosity to building AI tools that make research and everyday work easier.</p>
 
           <h3 class="about-sub">Recently abroad</h3>
           <p>I spent fall 2026 studying in Madrid and Prague and visited 13 countries in about four months, including Kyrgyzstan, Georgia, Morocco and Albania.</p>
@@ -201,9 +215,12 @@
 
           <h3 class="about-sub">Work</h3>
           <ul class="jobs">
-            <li><b>Facility Supervisor</b>, Cal Poly Recreation Center <span>Mar to Aug 2026</span></li>
-            <li><b>Bar Back</b>, American Junkie <span>Jun to Aug 2026</span></li>
-            <li><b>Busser</b>, Hook &amp; Plow <span>Dec 2023 to Aug 2026</span></li>
+            <li><b>Facility Supervisor</b>, Cal Poly Recreation Center <span>Mar to Aug 2026</span>
+              <p>Oversaw daily operations for a facility serving 400+ members at peak times, resolving member concerns and enforcing policies with professionalism.</p></li>
+            <li><b>Bar Back</b>, American Junkie <span>Jun to Aug 2026</span>
+              <p>Kept service moving during max-capacity World Cup crowds, communicating with a team of 6+ bartenders and servers.</p></li>
+            <li><b>Busser</b>, Hook &amp; Plow <span>Dec 2023 to Aug 2026</span>
+              <p>Worked in a restaurant serving 200+ covers a night, coordinating with servers and kitchen staff to keep service running smoothly.</p></li>
           </ul>
         </div>
       </div>

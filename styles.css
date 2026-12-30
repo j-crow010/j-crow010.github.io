@@ -11,7 +11,7 @@
   --pine: #1f3a2e;
   --pine-2: #142a20;
   --ember: #d9772b;
-  --ember-text: #a9551b;
+  --ember-text: #9c4d17;
   --ember-soft: #f8e6d4;
   --radius: 12px;
   --wrap: 1100px;
@@ -170,3 +170,27 @@ p { margin: 0 0 1rem; }
 }
 /* About photo: show the whole picture, no letterbox */
 .about-photo img { aspect-ratio: auto; object-fit: initial; background: none; box-shadow: 0 10px 30px rgba(31, 58, 46, .12); }
+
+/* Hero: one primary action, a clear secondary (resume), quiet text links */
+.quiet-links { display: inline-flex; align-items: center; gap: .25rem; }
+.quiet-links a { display: inline-flex; align-items: center; min-height: 2.9rem; padding: 0 .75rem; font-weight: 600; color: var(--pine); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 4px; border-radius: 8px; }
+.quiet-links a:hover { text-decoration-color: var(--ember); }
+
+/* Expandable "What I learned" */
+.more { margin-top: 1rem; border-top: 1px solid var(--line); }
+.more summary { cursor: pointer; list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  min-height: 2.9rem; padding: .3rem 0; font-weight: 600; color: var(--pine); }
+.more summary::-webkit-details-marker { display: none; }
+.more summary::after { content: "+"; font-size: 1.3rem; line-height: 1; color: var(--ember-text); }
+.more[open] summary::after { content: "−"; }
+.more summary:focus-visible { outline: 3px solid var(--ember-text); outline-offset: 2px; }
+.more > h4:first-of-type { margin-top: .2rem; }
+
+/* Work list: one line of substance under each role */
+.jobs li p { margin: .25rem 0 0; color: var(--ink-2); font-size: .97rem; max-width: 62ch; }
+
+/* Large text (zoom / 200% font): let the header and link rows wrap instead of overflowing */
+.header-row { height: auto; min-height: 3.5rem; flex-wrap: wrap; gap: .25rem 1rem; padding-block: .35rem; }
+.site-header ul { flex-wrap: wrap; }
+.quiet-links { flex-wrap: wrap; }
+.brand, .site-header nav a { overflow-wrap: anywhere; }
