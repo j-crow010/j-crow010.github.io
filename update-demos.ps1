@@ -16,7 +16,7 @@ foreach ($name in $demos.Keys) {
   $dest = Join-Path $here "demos\$name"
   Copy-Item $src $dest -Force
   # Add the "back to my website" button (bottom-left) to the copy only.
-  $back = '<a data-site-back href="../index.html#projects" aria-label="Back to Jaiden Crow''s website" style="position:fixed;z-index:2147483000;left:calc(14px + env(safe-area-inset-left, 0px));bottom:calc(14px + env(safe-area-inset-bottom, 0px));display:inline-flex;align-items:center;padding:9px 14px;border-radius:999px;background:#1f3a2e;color:#fff;font:600 13px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.2)">&larr; Jaiden Crow</a>'
+  $back = '<a data-site-back href="../index.html#projects" aria-label="Back to Jaiden Crow''s website" style="position:fixed;z-index:2147483000;left:calc(14px + env(safe-area-inset-left, 0px));bottom:calc(14px + env(safe-area-inset-bottom, 0px));display:inline-flex;align-items:center;padding:9px 14px;border-radius:999px;background:#1f46dc;color:#fff;font:600 13px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.2)">&larr; Jaiden Crow</a>'
   $html = [IO.File]::ReadAllText($dest)
   $i = $html.LastIndexOf('</body>')
   $html = if ($i -ge 0) { $html.Insert($i, "$back`n") } else { $html + $back }

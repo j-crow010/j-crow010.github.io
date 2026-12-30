@@ -13,10 +13,11 @@
   <meta property="og:image" content="https://j-crow010.github.io/assets/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Jaiden Crow, business student at Cal Poly. Projects: COMPASS, Breakline, Market Lens, AI Video Production System, Daily Dashboard.">
+  <meta property="og:image:alt" content="Jaiden Crow. I build AI tools that solve slow, manual problems. Looking for a Summer 2027 internship in sales, finance or business.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#1f3a2e">
+  <meta name="theme-color" content="#0b1124">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -29,6 +30,7 @@
         <ul>
           <li><a href="#projects">Projects</a></li>
           <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
           <li><a href="assets/jaiden-crow-resume.pdf" target="_blank" rel="noopener">Resume<span class="sr"> (PDF, opens in a new tab)</span></a></li>
         </ul>
       </nav>
@@ -38,188 +40,100 @@
   <main id="main">
     <!-- 1. INTRO -->
     <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="wrap">
-        <p class="eyebrow">Cal Poly San Luis Obispo · Class of 2028</p>
-        <h1 id="hero-title">Jaiden Crow</h1>
+      <div class="wrap hero-grid">
+        <div>
+                <h1 id="hero-title">Jaiden Crow</h1>
         <p class="lede">Business student at Cal Poly, graduating May 2028. I build AI tools that solve slow, manual problems. Looking for a Summer 2027 internship in sales, finance or business.</p>
-        <p class="facts">B.S. Business Administration, Finance concentration · Economics minor · Dean's List · 3.5 GPA</p>
+        <ul class="facts">
+          <li>B.S. Business Administration, Finance concentration</li><li>Economics minor</li><li>Dean's List</li><li>3.5 GPA</li>
+        </ul>
         <div class="actions">
           <a class="btn btn-primary" href="#projects">See my projects</a>
           <a class="btn" href="assets/jaiden-crow-resume.pdf" target="_blank" rel="noopener">Resume (PDF)<span class="sr"> opens in a new tab</span></a>
           <span class="quiet-links"><a href="https://www.linkedin.com/in/jaiden-crow" target="_blank" rel="noopener">LinkedIn<span class="sr"> (opens in a new tab)</span></a><a href="mailto:crowjaiden@gmail.com">Email</a></span>
         </div>
+        </div>
+        <nav class="board" aria-label="Project list">
+          <h2>Projects at a glance</h2>
+          <ul>
+            <li><a href="#compass" aria-haspopup="dialog"><b>COMPASS</b><span class="what">Which companies to contact first</span><span class="state ok">Working prototype</span></a></li>
+            <li><a href="#breakline" aria-haspopup="dialog"><b>Breakline</b><span class="what">Rental property analysis</span><span class="state ok">Working prototype</span></a></li>
+            <li><a href="#market-lens" aria-haspopup="dialog"><b>Market Lens</b><span class="what">Public company research</span><span class="state early">Early prototype</span></a></li>
+            <li><a href="#video" aria-haspopup="dialog"><b>AI Video Production System</b><span class="what">AI helpers for making short videos</span><span class="state team">Two-person project</span></a></li>
+            <li><a href="#dashboard" aria-haspopup="dialog"><b>Daily Dashboard</b><span class="what">My day on one screen</span><span class="state ok">Working prototype</span></a></li>
+          </ul>
+        </nav>
       </div>
-      <svg class="ridge" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-        <path d="M0 110 L90 70 L150 88 L250 30 L330 72 L400 55 L470 92 L560 40 L610 58 L700 18 L780 66 L850 50 L930 86 L1010 44 L1080 70 L1200 36"/>
-        <path class="far" d="M0 118 L120 96 L210 108 L320 80 L430 104 L540 84 L650 100 L760 78 L880 102 L990 82 L1100 98 L1200 88"/>
-      </svg>
+      <div class="skyline">
+        <svg viewBox="0 0 1200 240" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+          <g class="grid"><path d="M0 20H1200"/><path d="M0 77H1200"/><path d="M0 133H1200"/><path d="M0 190H1200"/><path d="M150 0V240"/><path d="M300 0V240"/><path d="M450 0V240"/><path d="M600 0V240"/><path d="M750 0V240"/><path d="M900 0V240"/><path d="M1050 0V240"/></g>
+          <polygon class="area" points="0,240 0,20 8,22 16,27 24,35 32,49 40,57 48,65 56,72 64,81 72,82 80,90 88,96 96,100 104,108 112,112 120,113 128,115 136,116 144,116 152,118 160,125 168,127 176,129 184,129 192,129 200,129 208,135 216,137 224,141 232,146 240,149 248,152 256,161 264,161 272,161 280,164 288,169 296,172 304,173 312,179 320,182 328,185 336,188 344,189 352,190 360,190 368,190 376,190 384,189 392,188 400,185 408,182 416,181 424,180 432,179 440,179 448,174 456,174 464,173 472,172 480,171 488,167 496,166 504,163 512,157 520,151 528,147 536,144 544,142 552,142 560,144 568,144 576,142 584,136 592,133 600,131 608,131 616,131 624,127 632,125 640,125 648,125 656,127 664,127 672,127 680,128 688,131 696,136 704,144 712,151 720,158 728,163 736,163 744,163 752,158 760,158 768,157 776,155 784,148 792,144 800,140 808,133 816,129 824,116 832,112 840,112 848,112 856,113 864,120 872,127 880,132 888,138 896,141 904,141 912,142 920,142 928,142 936,141 944,141 952,141 960,142 968,143 976,143 984,136 992,133 1000,127 1008,119 1016,111 1024,105 1032,103 1040,98 1048,95 1056,95 1064,96 1072,98 1080,100 1088,101 1096,101 1104,105 1112,109 1120,112 1128,112 1136,112 1144,106 1152,105 1160,104 1168,102 1176,96 1184,90 1192,90 1199,90 1200,240"/>
+          <polyline class="line" pathLength="1" points="0,20 8,22 16,27 24,35 32,49 40,57 48,65 56,72 64,81 72,82 80,90 88,96 96,100 104,108 112,112 120,113 128,115 136,116 144,116 152,118 160,125 168,127 176,129 184,129 192,129 200,129 208,135 216,137 224,141 232,146 240,149 248,152 256,161 264,161 272,161 280,164 288,169 296,172 304,173 312,179 320,182 328,185 336,188 344,189 352,190 360,190 368,190 376,190 384,189 392,188 400,185 408,182 416,181 424,180 432,179 440,179 448,174 456,174 464,173 472,172 480,171 488,167 496,166 504,163 512,157 520,151 528,147 536,144 544,142 552,142 560,144 568,144 576,142 584,136 592,133 600,131 608,131 616,131 624,127 632,125 640,125 648,125 656,127 664,127 672,127 680,128 688,131 696,136 704,144 712,151 720,158 728,163 736,163 744,163 752,158 760,158 768,157 776,155 784,148 792,144 800,140 808,133 816,129 824,116 832,112 840,112 848,112 856,113 864,120 872,127 880,132 888,138 896,141 904,141 912,142 920,142 928,142 936,141 944,141 952,141 960,142 968,143 976,143 984,136 992,133 1000,127 1008,119 1016,111 1024,105 1032,103 1040,98 1048,95 1056,95 1064,96 1072,98 1080,100 1088,101 1096,101 1104,105 1112,109 1120,112 1128,112 1136,112 1144,106 1152,105 1160,104 1168,102 1176,96 1184,90 1192,90 1199,90"/>
+        </svg>
+        <i class="last" style="top:37.5%"></i>
+      </div>
+      <div class="wrap"><p class="skyline-note">Not a stock. This is the mountain skyline from <a href="#about">a hike I took</a>.</p></div>
     </section>
 
     <section class="projects" id="projects" aria-labelledby="projects-title">
       <div class="wrap">
-        <h2 id="projects-title" class="section-title">Projects</h2>
-        <p class="section-note">I’m interested in how AI can improve business research, uncover opportunities, and support better decisions. To explore that, I design tools that bring together data, analysis, and practical business problems.</p>
-        <p class="section-note">For each project, I identify the problem, decide how the tool should work, and review its output and limitations. I use Claude Code to build the software and ChatGPT to help check my work and identify areas for improvement.</p>
-
-        <article class="project featured" id="compass" aria-labelledby="compass-title">
-          <figure class="shot"><img src="assets/compass.jpg" width="1200" height="545" loading="lazy" decoding="async" alt="COMPASS demo home screen. The top card says 'Call Supabase' with a priority score of 72 out of 100, a private funding round filed with the SEC, and an open security role."><figcaption>The COMPASS demo, using public data saved on Dec 28, 2026.</figcaption></figure>
-          <div class="p-grid">
-            <div class="p-side">
-              <p class="tags"><span class="status">Working prototype</span><span class="tag">Live demo</span></p>
-              <h3 id="compass-title"><svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="24" cy="24" r="20"/><circle cx="24" cy="24" r="2"/><path d="M24 7v4M24 37v4M7 24h4M37 24h4"/><path class="needle" d="M30 14 L26 26 L18 34 L22 22 Z"/></svg>COMPASS</h3>
-              <p class="tagline">Which companies to contact first, why now and what to say.</p>
-              <a class="btn btn-primary" href="https://j-crow010.github.io/compass-demo/?intro" target="_blank" rel="noopener">Try the COMPASS demo<span class="sr"> (opens in a new tab)</span></a>
-              <p class="disclaimer">The demo is a saved snapshot of public data.</p>
-            </div>
-            <div class="p-main">
-              <h4>The problem</h4>
-              <p>Salespeople who sell to startups spend hours deciding which companies are worth a call.</p>
-              <h4>How it works</h4>
-              <ol class="steps"><li>Add companies by name or website.</li><li>COMPASS checks 26 free public sources on each one and keeps only events it can verify.</li><li>You get a ranked list with a priority score out of 100, the reasons, and a drafted first message.</li></ol>
-              <h4>My role</h4>
-              <p>I designed it and built it with Claude Code. It started as a tool for my own internship networking, then I rebuilt it for salespeople.</p>
-              <h4>Limits</h4>
-              <p>The score ranks accounts. It doesn't predict who will buy. COMPASS drafts messages but never sends them.</p>
-
-              <details class="more">
-                <summary>What I learned</summary>
-              <h4>What I learned</h4>
-              <p>A score is only useful if people can check it, so each point is marked as observed (with a link to its source), inferred, or unknown.</p>
-              </details>
-            </div>
-          </div>
-        </article>
-        <article class="project" id="breakline" aria-labelledby="breakline-title">
-          <figure class="shot"><img src="assets/breakline.jpg" width="1229" height="539" loading="lazy" decoding="async" alt="Breakline demo analysis of a fictional Torrance duplex: $161,000 upfront cash, a 3.0% cap rate, negative monthly cash flow, and the break line chart marking the $10,388 rent needed to break even."><figcaption>The Breakline demo with a fictional sample property.</figcaption></figure>
-          <div class="p-grid">
-            <div class="p-side">
-              <p class="tags"><span class="status">Working prototype</span><span class="tag">Research tool · sample data</span></p>
-              <h3 id="breakline-title">Breakline</h3>
-              <p class="tagline">Rental property analysis for the South Bay of Los Angeles.</p>
-              <a class="btn btn-primary" href="demos/breakline.html" target="_blank" rel="noopener">Try the Breakline demo<span class="sr"> (opens in a new tab)</span></a>
-              <p class="disclaimer">A research tool, not financial advice. The demo uses fictional properties.</p>
-            </div>
-            <div class="p-main">
-              <h4>The problem</h4>
-              <p>Listing sites show a price. They don't show the cash you need upfront or whether the rent covers the costs.</p>
-              <h4>How it works</h4>
-              <ol class="steps"><li>Enter a property, import a file or paste listing text.</li><li>Review every assumption. Each one says where it came from.</li><li>See monthly cash flow, the rent needed to break even, a downside case and an Excel workbook.</li></ol>
-              <h4>My role</h4>
-              <p>My brother started looking for his first property, so I designed Breakline to help him and built it with Claude Code.</p>
-              <details class="more">
-                <summary>What I learned</summary>
-              <h4>What I learned</h4>
-              <p>A missing number should stay missing. Turning it into $0 makes a bad deal look good.</p>
-
-              </details>
-            </div>
-          </div>
-        </article>
-        <article class="project" id="market-lens" aria-labelledby="ml-title">
-          <figure class="shot"><img src="assets/market-lens.jpg" width="1229" height="539" loading="lazy" decoding="async" alt="Market Lens demo page for Harbor Peak Robotics, a fictional company, with a banner saying the data is made up, a price chart, key numbers and a Capital Trail score."><figcaption>The Market Lens demo with a fictional sample company.</figcaption></figure>
-          <div class="p-grid">
-            <div class="p-side">
-              <p class="tags"><span class="status">Early prototype</span><span class="tag">Research tool · sample data</span></p>
-              <h3 id="ml-title">Market Lens</h3>
-              <p class="tagline">Public company research in one place.</p>
-              <a class="btn btn-primary" href="demos/market-lens.html" target="_blank" rel="noopener">Try the Market Lens demo<span class="sr"> (opens in a new tab)</span></a>
-              <p class="disclaimer">A research and learning tool, not financial advice. It can't place real trades. The demo uses a fictional company.</p>
-            </div>
-            <div class="p-main">
-              <h4>The problem</h4>
-              <p>Company filings, news and congressional stock disclosures live on different sites.</p>
-              <h4>How it works</h4>
-              <ol class="steps"><li>Search a company or ticker.</li><li>Read a brief where each claim is labeled as a sourced fact or an interpretation, with links to the evidence, plus congressional disclosures in the Capital Trail section.</li><li>Check a trade idea against simple rules, and practice with simulated trades only.</li></ol>
-              <h4>My role</h4>
-              <p>I was curious how AI could help with investing. I designed it and built it with Claude Code by joining two of my earlier projects, Capital Trail and Trading Command Center.</p>
-              <details class="more">
-                <summary>What I learned</summary>
-              <h4>What I learned</h4>
-              <p>AI is most useful when it shows its sources and separates facts from opinions.</p>
-
-              </details>
-            </div>
-          </div>
-        </article>
-        <article class="project" id="video" aria-labelledby="video-title">
-          <figure class="shot"><img src="assets/studio-crew.jpg" width="1400" height="614" loading="lazy" decoding="async" alt="AI video demo showing a crew run: the manager agent's one-page brief for a placeholder ad, followed by the writer's hooks."><figcaption>The AI video demo with placeholder examples.</figcaption></figure>
-          <div class="p-grid">
-            <div class="p-side">
-              <p class="tags"><span class="status muted">Two-person project</span><span class="tag">Demo · placeholder examples</span></p>
-              <h3 id="video-title">AI Video Production System</h3>
-              <p class="tagline">AI helpers for making short videos, with people in charge.</p>
-              <a class="btn btn-primary" href="demos/ai-video.html" target="_blank" rel="noopener">Try the AI video demo<span class="sr"> (opens in a new tab)</span></a>
-              <p class="disclaimer">The demo uses placeholder characters and a made-up client to show how the system works.</p>
-            </div>
-            <div class="p-main">
-              <h4>The problem</h4>
-              <p>Short videos take a lot of steps, and generating clips costs money, so a weak script is expensive.</p>
-              <h4>How it works</h4>
-              <ol class="steps"><li>Nine AI agents spot trends, write a one-page plan and draft scripts.</li><li>People approve the plan, pick a script and approve the cost.</li><li>The agents check every clip and write captions. A person posts. The agents never do.</li></ol>
-              <h4>My role</h4>
-              <p>I built the crew with my teammate Thomas Griffin, using Claude Code. Most agents are still prototypes.</p>
-              <details class="more">
-                <summary>What I learned</summary>
-              <h4>What I learned</h4>
-              <p>Putting people at the approval steps keeps AI fast without letting it spend money or post on its own.</p>
-
-              </details>
-            </div>
-          </div>
-        </article>
-        <article class="project" id="dashboard" aria-labelledby="dash-title">
-          <figure class="shot"><img src="assets/daily-dashboard.jpg" width="1229" height="539" loading="lazy" decoding="async" alt="Daily Dashboard demo home screen for a fictional person, Alex: the next event with a countdown, an assistant's one-line read on the day, and today's tasks and habits."><figcaption>The Daily Dashboard demo with sample data for a fictional person.</figcaption></figure>
-          <div class="p-grid">
-            <div class="p-side">
-              <p class="tags"><span class="status">Working prototype</span><span class="tag">Demo · sample data</span></p>
-              <h3 id="dash-title">Daily Dashboard</h3>
-              <p class="tagline">My calendar, habits, goals, health and money on one screen.</p>
-              <a class="btn btn-primary" href="demos/daily-dashboard.html" target="_blank" rel="noopener">Try the Daily Dashboard demo<span class="sr"> (opens in a new tab)</span></a>
-              <p class="disclaimer">The demo uses sample data for a fictional person. The real one runs on my own computer.</p>
-            </div>
-            <div class="p-main">
-              <h4>The problem</h4>
-              <p>My calendar, habit tracker, workouts and budget were in different apps, so nothing told me what mattered today.</p>
-              <h4>How it works</h4>
-              <ol class="steps"><li>It opens when I log in and shows what's next, with a countdown.</li><li>Goals and weekly targets show whether I'm on pace: green, amber or red.</li><li>I tell its assistant what I did in plain words, and it logs it.</li></ol>
-              <h4>My role</h4>
-              <p>I wanted to be more productive and organized, so I designed it and built it with Claude Code.</p>
-              <details class="more">
-                <summary>What I learned</summary>
-              <h4>What I learned</h4>
-              <p>An assistant should only say it did something when it actually did it.</p>
-              </details>
-            </div>
-          </div>
-        </article>
+        <div class="projects-head">
+          <h2 id="projects-title" class="section-title">Projects</h2>
+          <a class="how" href="#how" aria-haspopup="dialog">How I work on these</a>
+        </div>
+        <div class="cards">
+          <a class="card lead" href="#compass" aria-haspopup="dialog">
+            <img src="assets/compass.jpg" width="1200" height="545" alt="">
+            <span class="card-text"><b>COMPASS</b><span class="state ok">Working prototype</span><span class="what">Which companies to contact first, why now and what to say.</span></span>
+          </a>
+          <a class="card" href="#breakline" aria-haspopup="dialog">
+            <img src="assets/breakline.jpg" width="1229" height="539" alt="">
+            <span class="card-text"><b>Breakline</b><span class="state ok">Working prototype</span><span class="what">Rental property analysis for the South Bay of Los Angeles.</span></span>
+          </a>
+          <a class="card" href="#market-lens" aria-haspopup="dialog">
+            <img src="assets/market-lens.jpg" width="1229" height="539" alt="">
+            <span class="card-text"><b>Market Lens</b><span class="state early">Early prototype</span><span class="what">Public company research in one place.</span></span>
+          </a>
+          <a class="card" href="#video" aria-haspopup="dialog">
+            <img src="assets/studio-crew.jpg" width="1400" height="614" alt="">
+            <span class="card-text"><b>AI Video Production System</b><span class="state team">Two-person project</span><span class="what">AI helpers for making short videos, with people in charge.</span></span>
+          </a>
+          <a class="card" href="#dashboard" aria-haspopup="dialog">
+            <img src="assets/daily-dashboard.jpg" width="1229" height="539" alt="">
+            <span class="card-text"><b>Daily Dashboard</b><span class="state ok">Working prototype</span><span class="what">My calendar, habits, goals, health and money on one screen.</span></span>
+          </a>
+        </div>
       </div>
     </section>
 
     <!-- 6. ABOUT -->
     <section class="about" id="about" aria-labelledby="about-title">
       <div class="wrap about-grid">
-        <figure class="about-photo">
-          <img src="images/jaiden-hiking.jpg" width="1200" height="1600" loading="lazy" decoding="async"
-               alt="Jaiden wearing a hiking backpack, looking out over a mountain valley at sunset">
-        </figure>
-        <div class="about-text">
+        <div class="about-intro">
           <h2 id="about-title" class="section-title">
-            <svg class="icon sm" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M16 14c0-5 3.5-8 8-8s8 3 8 8"/><rect x="11" y="14" width="26" height="28" rx="6"/><path d="M17 26h14v9H17z"/><path d="M11 22H7v14h4M37 22h4v14h-4"/></svg>
             About me
           </h2>
           <p>I'm Jaiden, a business student from Hermosa Beach, CA. I've spent several years in restaurants and customer-facing roles, where I learned to listen, stay calm and figure out what people need. I bring that same curiosity to building AI tools that make research and everyday work easier.</p>
-
+        </div>
+        <figure class="about-photo">
+          <img src="images/jaiden-hiking.jpg" width="1200" height="1600" loading="lazy" decoding="async"
+               alt="Jaiden wearing a hiking backpack, looking out over a mountain valley at sunset">
+          <svg viewBox="0 0 1200 1600" aria-hidden="true" focusable="false"><polyline points="0,399 8,401 16,407 24,416 32,432 40,441 48,450 56,458 64,468 72,469 80,478 88,485 96,490 104,499 112,504 120,505 128,507 136,508 144,508 152,510 160,518 168,520 176,523 184,523 192,523 200,523 208,530 216,532 224,536 232,542 240,546 248,549 256,559 264,559 272,559 280,562 288,568 296,572 304,573 312,579 320,583 328,586 336,590 344,591 352,592 360,592 368,592 376,592 384,591 392,590 400,586 408,583 416,582 424,581 432,580 440,580 448,574 456,574 464,573 472,572 480,570 488,566 496,565 504,561 512,555 520,548 528,543 536,540 544,538 552,538 560,540 568,540 576,538 584,531 592,527 600,525 608,525 616,525 624,520 632,518 640,518 648,518 656,520 664,521 672,521 680,522 688,525 696,531 704,540 712,548 720,556 728,561 736,561 744,561 752,556 760,556 768,555 776,552 784,544 792,540 800,535 808,527 816,523 824,508 832,503 840,503 848,504 856,505 864,513 872,520 880,526 888,533 896,536 904,536 912,537 920,537 928,537 936,536 944,536 952,536 960,537 968,539 976,539 984,531 992,527 1000,520 1008,511 1016,502 1024,496 1032,493 1040,487 1048,484 1056,484 1064,485 1072,488 1080,490 1088,491 1096,491 1104,495 1112,500 1120,504 1128,504 1136,503 1144,497 1152,496 1160,494 1168,492 1176,485 1184,478 1192,478 1199,479"/></svg>
+          <figcaption>The line at the top of this page, where it came from.</figcaption>
+        </figure>
+        <div class="about-abroad">
           <h3 class="about-sub">Recently abroad</h3>
           <p>I spent fall 2026 studying in Madrid and Prague and visited 13 countries in about four months, including Kyrgyzstan, Georgia, Morocco and Albania.</p>
           <p>In most places, I could get by with a little shared English. In Kyrgyzstan and Kazakhstan, the common second language was Russian, and I didn't speak it. I got around with hand gestures, smiles and Google Translate when I had signal. It didn't take away from the trip. It made it more exciting.</p>
-
+        </div>
+        <div class="about-work">
           <h3 class="about-sub">Work</h3>
           <ul class="jobs">
-            <li><b>Facility Supervisor</b>, Cal Poly Recreation Center <span>Mar to Aug 2026</span>
+            <li><h4>Facility Supervisor</h4><span class="place">Cal Poly Recreation Center</span><span class="when">Mar to Aug 2026</span>
               <p>Oversaw daily operations for a facility serving 400+ members at peak times, resolving member concerns and enforcing policies with professionalism.</p></li>
-            <li><b>Bar Back</b>, American Junkie <span>Jun to Aug 2026</span>
+            <li><h4>Bar Back</h4><span class="place">American Junkie</span><span class="when">Jun to Aug 2026</span>
               <p>Kept service moving during max-capacity World Cup crowds, communicating with a team of 6+ bartenders and servers.</p></li>
-            <li><b>Busser</b>, Hook &amp; Plow <span>Dec 2023 to Aug 2026</span>
+            <li><h4>Busser</h4><span class="place">Hook &amp; Plow</span><span class="when">Dec 2023 to Aug 2026</span>
               <p>Worked in a restaurant serving 200+ covers a night, coordinating with servers and kitchen staff to keep service running smoothly.</p></li>
           </ul>
         </div>
@@ -233,6 +147,7 @@
         <p>Email is the best way to reach me. I'm happy to walk you through any of these projects.</p>
         <div class="actions">
           <a class="btn btn-light" href="mailto:crowjaiden@gmail.com">crowjaiden@gmail.com</a>
+          <a class="btn btn-outline-light" href="tel:+13107017200">(310) 701-7200</a>
           <a class="btn btn-outline-light" href="https://www.linkedin.com/in/jaiden-crow" target="_blank" rel="noopener">LinkedIn<span class="sr"> (opens in a new tab)</span></a>
           <a class="btn btn-outline-light" href="assets/jaiden-crow-resume.pdf" target="_blank" rel="noopener">Resume<span class="sr"> (PDF, opens in a new tab)</span></a>
         </div>
@@ -243,5 +158,147 @@
   <footer class="site-footer">
     <div class="wrap"><p>Designed by Jaiden Crow and built with Claude Code. A personal site, not affiliated with Cal Poly.</p></div>
   </footer>
+
+  <dialog class="sheet project" id="compass" aria-labelledby="compass-title">
+    <button type="button" class="close" aria-label="Close COMPASS">Close</button>
+    <div class="p-wrap">
+          <figure class="shot"><img src="assets/compass.jpg" width="1200" height="545" loading="lazy" decoding="async" alt="COMPASS demo home screen. The top card says 'Call Supabase' with a priority score of 72 out of 100, a private funding round filed with the SEC, and an open security role."><figcaption>The COMPASS demo, using public data saved on Dec 28, 2026.</figcaption></figure>
+          <div class="p-grid">
+            <div class="p-side">
+              <p class="tags"><span class="status">Working prototype</span><span class="tag">Live demo</span></p>
+              <h3 id="compass-title">COMPASS</h3>
+              <p class="tagline">Which companies to contact first, why now and what to say.</p>
+              <a class="btn btn-primary" href="https://j-crow010.github.io/compass-demo/?intro" target="_blank" rel="noopener">Try the COMPASS demo<span class="sr"> (opens in a new tab)</span></a>
+              <p class="disclaimer">The demo is a saved snapshot of public data.</p>
+            </div>
+            <div class="p-main">
+              <div class="points"><div class="pt"><h4>The problem</h4>
+              <p>Salespeople who sell to startups spend hours deciding which companies are worth a call.</p></div><div class="pt"><h4>How it works</h4>
+              <ol class="steps"><li>Add companies by name or website.</li><li>COMPASS checks 26 free public sources on each one and keeps only events it can verify.</li><li>You get a ranked list with a priority score out of 100, the reasons, and a drafted first message.</li></ol></div><div class="pt"><h4>My role</h4>
+              <p>I designed it and built it with Claude Code. It started as a tool for my own internship networking, then I rebuilt it for salespeople.</p></div><div class="pt"><h4>Limits</h4>
+              <p>The score ranks accounts. It doesn't predict who will buy. COMPASS drafts messages but never sends them.</p></div></div>
+              <details class="more">
+                <summary>What I learned</summary>
+              <p>A score is only useful if people can check it, so each point is marked as observed (with a link to its source), inferred, or unknown.</p>
+              </details>
+            </div>
+          </div>
+        </div>
+    <p class="more-projects"><a href="#dashboard">Previous: Daily Dashboard</a><a href="#breakline">Next: Breakline</a></p>
+  </dialog>
+  <dialog class="sheet project" id="breakline" aria-labelledby="breakline-title">
+    <button type="button" class="close" aria-label="Close Breakline">Close</button>
+    <div class="p-wrap">
+          <figure class="shot"><img src="assets/breakline.jpg" width="1229" height="539" loading="lazy" decoding="async" alt="Breakline demo analysis of a fictional Torrance duplex: $161,000 upfront cash, a 3.0% cap rate, negative monthly cash flow, and the break line chart marking the $10,388 rent needed to break even."><figcaption>The Breakline demo with a fictional sample property.</figcaption></figure>
+          <div class="p-grid">
+            <div class="p-side">
+              <p class="tags"><span class="status">Working prototype</span><span class="tag">Research tool · sample data</span></p>
+              <h3 id="breakline-title">Breakline</h3>
+              <p class="tagline">Rental property analysis for the South Bay of Los Angeles.</p>
+              <a class="btn btn-primary" href="demos/breakline.html" target="_blank" rel="noopener">Try the Breakline demo<span class="sr"> (opens in a new tab)</span></a>
+              <p class="disclaimer">A research tool, not financial advice. The demo uses fictional properties.</p>
+            </div>
+            <div class="p-main">
+              <div class="points"><div class="pt"><h4>The problem</h4>
+              <p>Listing sites show a price. They don't show the cash you need upfront or whether the rent covers the costs.</p></div><div class="pt"><h4>How it works</h4>
+              <ol class="steps"><li>Enter a property, import a file or paste listing text.</li><li>Review every assumption. Each one says where it came from.</li><li>See monthly cash flow, the rent needed to break even, a downside case and an Excel workbook.</li></ol></div><div class="pt"><h4>My role</h4>
+              <p>My brother started looking for his first property, so I designed Breakline to help him and built it with Claude Code.</p></div></div>
+              <details class="more">
+                <summary>What I learned</summary>
+              <p>A missing number should stay missing. Turning it into $0 makes a bad deal look good.</p>
+
+              </details>
+            </div>
+          </div>
+        </div>
+    <p class="more-projects"><a href="#compass">Previous: COMPASS</a><a href="#market-lens">Next: Market Lens</a></p>
+  </dialog>
+  <dialog class="sheet project" id="market-lens" aria-labelledby="ml-title">
+    <button type="button" class="close" aria-label="Close Market Lens">Close</button>
+    <div class="p-wrap">
+          <figure class="shot"><img src="assets/market-lens.jpg" width="1229" height="539" loading="lazy" decoding="async" alt="Market Lens demo page for Harbor Peak Robotics, a fictional company, with a banner saying the data is made up, a price chart, key numbers and a Capital Trail score."><figcaption>The Market Lens demo with a fictional sample company.</figcaption></figure>
+          <div class="p-grid">
+            <div class="p-side">
+              <p class="tags"><span class="status early">Early prototype</span><span class="tag">Research tool · sample data</span></p>
+              <h3 id="ml-title">Market Lens</h3>
+              <p class="tagline">Public company research in one place.</p>
+              <a class="btn btn-primary" href="demos/market-lens.html" target="_blank" rel="noopener">Try the Market Lens demo<span class="sr"> (opens in a new tab)</span></a>
+              <p class="disclaimer">A research and learning tool, not financial advice. It can't place real trades. The demo uses a fictional company.</p>
+            </div>
+            <div class="p-main">
+              <div class="points"><div class="pt"><h4>The problem</h4>
+              <p>Company filings, news and congressional stock disclosures live on different sites.</p></div><div class="pt"><h4>How it works</h4>
+              <ol class="steps"><li>Search a company or ticker.</li><li>Read a brief where each claim is labeled as a sourced fact or an interpretation, with links to the evidence, plus congressional disclosures in the Capital Trail section.</li><li>Check a trade idea against simple rules, and practice with simulated trades only.</li></ol></div><div class="pt"><h4>My role</h4>
+              <p>I was curious how AI could help with investing. I designed it and built it with Claude Code by joining two of my earlier projects, Capital Trail and Trading Command Center.</p></div></div>
+              <details class="more">
+                <summary>What I learned</summary>
+              <p>AI is most useful when it shows its sources and separates facts from opinions.</p>
+
+              </details>
+            </div>
+          </div>
+        </div>
+    <p class="more-projects"><a href="#breakline">Previous: Breakline</a><a href="#video">Next: AI Video Production System</a></p>
+  </dialog>
+  <dialog class="sheet project" id="video" aria-labelledby="video-title">
+    <button type="button" class="close" aria-label="Close AI Video Production System">Close</button>
+    <div class="p-wrap">
+          <figure class="shot"><img src="assets/studio-crew.jpg" width="1400" height="614" loading="lazy" decoding="async" alt="AI video demo showing a crew run: the manager agent's one-page brief for a placeholder ad, followed by the writer's hooks."><figcaption>The AI video demo with placeholder examples.</figcaption></figure>
+          <div class="p-grid">
+            <div class="p-side">
+              <p class="tags"><span class="status team">Two-person project</span><span class="tag">Demo · placeholder examples</span></p>
+              <h3 id="video-title">AI Video Production System</h3>
+              <p class="tagline">AI helpers for making short videos, with people in charge.</p>
+              <a class="btn btn-primary" href="demos/ai-video.html" target="_blank" rel="noopener">Try the AI video demo<span class="sr"> (opens in a new tab)</span></a>
+              <p class="disclaimer">The demo uses placeholder characters and a made-up client to show how the system works.</p>
+            </div>
+            <div class="p-main">
+              <div class="points"><div class="pt"><h4>The problem</h4>
+              <p>Short videos take a lot of steps, and generating clips costs money, so a weak script is expensive.</p></div><div class="pt"><h4>How it works</h4>
+              <ol class="steps"><li>Nine AI agents spot trends, write a one-page plan and draft scripts.</li><li>People approve the plan, pick a script and approve the cost.</li><li>The agents check every clip and write captions. A person posts. The agents never do.</li></ol></div><div class="pt"><h4>My role</h4>
+              <p>I built the crew with my teammate Thomas Griffin, using Claude Code. Most agents are still prototypes.</p></div></div>
+              <details class="more">
+                <summary>What I learned</summary>
+              <p>Putting people at the approval steps keeps AI fast without letting it spend money or post on its own.</p>
+
+              </details>
+            </div>
+          </div>
+        </div>
+    <p class="more-projects"><a href="#market-lens">Previous: Market Lens</a><a href="#dashboard">Next: Daily Dashboard</a></p>
+  </dialog>
+  <dialog class="sheet project" id="dashboard" aria-labelledby="dash-title">
+    <button type="button" class="close" aria-label="Close Daily Dashboard">Close</button>
+    <div class="p-wrap">
+          <figure class="shot"><img src="assets/daily-dashboard.jpg" width="1229" height="539" loading="lazy" decoding="async" alt="Daily Dashboard demo home screen for a fictional person, Alex: the next event with a countdown, an assistant's one-line read on the day, and today's tasks and habits."><figcaption>The Daily Dashboard demo with sample data for a fictional person.</figcaption></figure>
+          <div class="p-grid">
+            <div class="p-side">
+              <p class="tags"><span class="status">Working prototype</span><span class="tag">Demo · sample data</span></p>
+              <h3 id="dash-title">Daily Dashboard</h3>
+              <p class="tagline">My calendar, habits, goals, health and money on one screen.</p>
+              <a class="btn btn-primary" href="demos/daily-dashboard.html" target="_blank" rel="noopener">Try the Daily Dashboard demo<span class="sr"> (opens in a new tab)</span></a>
+              <p class="disclaimer">The demo uses sample data for a fictional person. The real one runs on my own computer.</p>
+            </div>
+            <div class="p-main">
+              <div class="points"><div class="pt"><h4>The problem</h4>
+              <p>My calendar, habit tracker, workouts and budget were in different apps, so nothing told me what mattered today.</p></div><div class="pt"><h4>How it works</h4>
+              <ol class="steps"><li>It opens when I log in and shows what's next, with a countdown.</li><li>Goals and weekly targets show whether I'm on pace: green, amber or red.</li><li>I tell its assistant what I did in plain words, and it logs it.</li></ol></div><div class="pt"><h4>My role</h4>
+              <p>I wanted to be more productive and organized, so I designed it and built it with Claude Code.</p></div></div>
+              <details class="more">
+                <summary>What I learned</summary>
+              <p>An assistant should only say it did something when it actually did it.</p>
+              </details>
+            </div>
+          </div>
+        </div>
+    <p class="more-projects"><a href="#video">Previous: AI Video Production System</a><a href="#compass">Next: COMPASS</a></p>
+  </dialog>
+  <dialog class="sheet how-sheet" id="how" aria-labelledby="how-title">
+    <button type="button" class="close" aria-label="Close How I work">Close</button>
+    <h3 id="how-title">How I work on these</h3>
+    <p>I’m interested in how AI can improve business research, uncover opportunities, and support better decisions. To explore that, I design tools that bring together data, analysis, and practical business problems.</p>
+    <p>For each project, I identify the problem, decide how the tool should work, and review its output and limitations. I use Claude Code to build the software and ChatGPT to help check my work and identify areas for improvement.</p>
+  </dialog>
+  <script src="script.js"></script>
 </body>
 </html>

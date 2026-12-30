@@ -1,16 +1,19 @@
 # Updating the portfolio
 
-Everything is in `index.html`. Each project is one `<article>` block, marked with a
-comment like `<!-- ===== 3. BREAKLINE ===== -->`. You can also just ask Claude:
-"update Breakline's status on my portfolio to Demo available".
+The text is in `index.html`, the look is in `styles.css`, and `script.js` opens the project
+descriptions and highlights the sticky nav. You can also just ask Claude: "update Breakline's
+status on my portfolio".
+
+## Where each project appears (change all three)
+1. The "Projects at a glance" list next to your name (`<nav class="board">`).
+2. Its card in the Projects section (`<a class="card" href="#breakline">`).
+3. Its full description (`<dialog class="sheet project" id="breakline">`), near the bottom of the file.
+
+A link such as `https://j-crow010.github.io/#compass` opens that description directly.
 
 ## Change a status
-Edit the words inside `<span class="status ...">`. The class sets the color:
-`status-live` / `status-proto` (green) or `status-early` / `status-team` (gray).
-The `<span class="tag">` next to it is a second short label (for example "Live demo").
-
-## Change a description
-Edit the text inside the `<p>` and `<li>` tags in that project's block. Keep sentences short.
+Edit the words in all three places. The class sets the color: `ok` or none (mint), `early` (sand),
+`team` (light blue).
 
 ## Replace a screenshot
 Save the new image over the old file in `assets/` (`compass.jpg`, `breakline.jpg`,
@@ -24,13 +27,14 @@ HTML files into `demos/` (never source code), then scans them for emails, file p
 The COMPASS demo lives in its own site (`~/projects/compass-demo`, `publish-demo.ps1`).
 
 ## Add or remove a demo button
-Change the `href` on the "Try the ... demo" link. Delete the whole `<a class="btn ...">` if a
+Change the `href` on the "Try the ... demo" link. It is inside the project's `<dialog>`. Delete the whole `<a class="btn ...">` if a
 demo isn't ready.
 
 ## Update the resume
 Edit `resume-src/resume.html` (the public copy: no phone, street address or references), then print it to
 `assets/jaiden-crow-resume.pdf` with Edge:
-`msedge --headless=new --no-pdf-header-footer --print-to-pdf=assets\jaiden-crow-resume.pdf resume-srcesume.html`.
+`msedge --headless=new --no-pdf-header-footer --print-to-pdf=assets\jaiden-crow-resume.pdf resume-src
+esume.html`.
 Your original resume in Downloads is never changed.
 
 ## Preview locally
