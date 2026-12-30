@@ -1,71 +1,74 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><title>Jaiden Crow · Resume</title>
 <style>
-@page { size: Letter; margin: 0.38in 0.48in; }
-body { font: 9.5pt/1.25 "Times New Roman", Times, serif; color: #111; margin: 0; }
+@page { size: Letter; margin: 0.5in 0.6in; }
+body { font: 10.4pt/1.24 "Times New Roman", Times, serif; color: #111; margin: 0; }
 h1 { text-align: center; font-size: 20pt; letter-spacing: .04em; margin: 0; }
-.contact { text-align: center; font-size: 9.6pt; margin: 2pt 0 8pt; }
-.contact a { color: #111; text-decoration: none; }
-h2 { font-size: 10.4pt; margin: 6pt 0 2pt; padding-bottom: 1.5pt; border-bottom: 1px solid #111; }
+.contact { text-align: center; font-size: 10.4pt; margin: 2pt 0 8pt; }
+.contact a { color: #111; text-decoration: none; } p a { color: #111; white-space: nowrap; }
+h2 { font-size: 12pt; margin: 9pt 0 4pt; padding-bottom: 1.5pt; border-bottom: 1px solid #111; }
 .row { display: flex; justify-content: space-between; gap: 12pt; } .row > span:last-child { white-space: nowrap; }
 .row b { font-weight: 700; }
 .sub { font-style: italic; }
-ul { margin: 1pt 0 3pt; padding-left: 16pt; }
-li { margin-bottom: .5pt; }
+ul { margin: 1pt 0 5pt; padding-left: 16pt; }
+li { margin-bottom: 1.5pt; }
 p { margin: 1pt 0; }
 </style></head>
 <body>
 <h1>JAIDEN CROW</h1>
-<div class="contact">Hermosa Beach, CA • crowjaiden@gmail.com • <a href="https://www.linkedin.com/in/jaiden-crow">linkedin.com/in/jaiden-crow</a> • <a href="https://j-crow010.github.io/">j-crow010.github.io</a></div>
+<div class="contact">Hermosa Beach, CA • (310) 701-7200 • <a href="mailto:crowjaiden@gmail.com">crowjaiden@gmail.com</a> • <a href="https://www.linkedin.com/in/jaiden-crow">linkedin.com/in/jaiden-crow</a> • <a href="https://j-crow010.github.io/">j-crow010.github.io</a></div>
 
 <h2>Education</h2>
 <div class="row"><b>California Polytechnic State University – Orfalea College of Business</b><span>San Luis Obispo, CA</span></div>
-<div class="row sub"><span>Bachelor of Science in Business Administration, Finance Concentration; Minor in Economics</span><span>Expected Graduation: May 2028</span></div>
+<div class="row sub"><span>B.S. in Business Administration, Finance Concentration; Minor in Economics</span><span>Graduation Date: May 2028</span></div>
 <ul>
-<li>GPA: 3.5 · Dean's List (Fall 2024, Fall 2025, Winter 2026)</li>
-<li>Involvement: Cal Poly Real Estate Club, Financial Management Association (FMA), Entrepreneurship Club, Delta Chi Fraternity</li>
-<li>Study abroad: Madrid and Prague, Fall 2026</li>
+<li><b>GPA:</b> 3.44 | <b>Academic Honors:</b> Dean's List (Fall 2024, Fall 2025, Winter 2026)</li>
+<li><b>Study Abroad:</b> Madrid and Prague (Fall 2026)</li>
+<li><b>Involvement:</b> Cal Poly Real Estate Club, Financial Management Association (FMA), Entrepreneurship Club, Delta Chi</li>
 </ul>
 
 <h2>AI Projects – Designed by me, built with Claude Code</h2>
+<p><b>COMPASS – B2B Sales Research &amp; Prospecting Tool</b> (<a href="https://j-crow010.github.io/compass-demo/?intro">public demo</a>)</p>
 <ul>
-<li><b>COMPASS – Sales Account Research Tool</b> — Started as an internship networking tool, rebuilt for sales: researches startups across 26 free public sources, keeps only events it can verify, and ranks accounts with a 100-point priority score and cited reasons; drafts a first message from the strongest signal but never sends anything (working prototype, public demo)</li>
-<li><b>Market Lens – Company Research Tool</b> — Builds a sourced research brief for one public company, shows congressional stock disclosures from official Senate and House records (Capitol Trail), checks trade ideas against simple rules, and allows simulated paper trades only; exports an Excel workbook (early prototype, research and learning only)</li>
-<li><b>Breakline – Real Estate Deal Desk</b> — Built to help my brother evaluate his first property: analyzes South Bay Los Angeles rental properties: upfront cash, monthly cash flow, cap rate, cash-on-cash return, the rent needed to break even and a downside case, with every input labeled by source and a working Excel export (working prototype, research tool)</li>
-<li><b>Daily Dashboard</b> — Built to be more productive and organized: one screen for calendar, habits, goals, health and finances, with an assistant that logs what I tell it and opens my other AI tools (daily use, public demo with sample data)</li>
-<li><b>AI Video Production System</b> — With teammate Thomas Griffin, built a crew of nine AI agents that help plan, script, check and caption short videos, with people approving the plan, script, cost and posting (team project, prototypes)</li>
+<li>Built a tool that checks startups against 26 public sources, including SEC filings, job boards, and news, to show salespeople who to contact first, why now, and what to say</li>
+<li>Designed a 19-criteria, 100-point score that ranks accounts by fit, buying intent, and reachability; started it for my own internship networking, then rebuilt it for sales teams</li>
 </ul>
-
-<h2>Additional Experience – Forage Virtual Job Simulations</h2>
+<p><b>AI Video Production System</b></p>
 <ul>
-<li><b>CBRE Sales Virtual Experience Program</b> — reviewed rent rolls and built location summaries as part of a real estate sales team — Forage job simulation, 2 hrs, July 2026</li>
-<li><b>CBRE Facilities Management Virtual Experience Program</b> — practiced business continuity planning and procurement due diligence — Forage job simulation, 2 hrs, July 2026</li>
-<li><b>CBRE Commercial Real Estate Virtual Experience Program</b> — built client relationship and sector knowledge skills through CRE advisory tasks — Forage job simulation, 2 hrs, July 2026</li>
+<li>With one teammate, built a crew of 9 AI agents that spot trends, draft scripts, check clips, and write captions for short videos, with people approving the plan, script, and cost</li>
+<li>Cut trend research run time 60% (50 to 20 seconds) with a Python pipeline that pulls from 14 public sources; made 100+ commits to a shared GitHub repository</li>
 </ul>
+<p><b>Market Lens – Public Company Research Tool</b></p>
+<ul>
+<li>Built a tool that turns SEC filings, price history, news, and congressional stock disclosures into a research brief on one company, with every claim linked to its source and an Excel export</li>
+<li>Added a rule-based 100-point stock score and a check that compares each disclosure with the original Senate or House filing</li>
+</ul>
+<p><b>Breakline – Real Estate Deal Analyzer</b></p>
+<ul>
+<li>Built to help my brother evaluate his first property: calculates 20+ metrics across 12 South Bay markets, including cash flow, cap rate, and break-even rent, with a downside case and Excel export</li>
+</ul>
+<p><b>Live demos of all four:</b> <a href="https://j-crow010.github.io/">j-crow010.github.io</a></p>
 
 <h2>Work Experience</h2>
+<p class="sub">Held three jobs at once in summer 2026</p>
 <div class="row"><b>Bar Back, American Junkie</b><span class="sub">June 2026 – August 2026</span></div>
 <ul>
-<li>Executed high-volume bar service during max-capacity crowds for World Cup match broadcasts, under pressure in a fast-paced, client-facing environment</li>
-<li>Communicated clearly with a team of 6+ bartenders and servers during high-pressure rushes, building teamwork, multitasking, and composure under stress</li>
+<li>Kept bar service moving during max-capacity World Cup crowds, coordinating with a team of 6+ bartenders and servers</li>
 </ul>
 <div class="row"><b>Facility Supervisor, Cal Poly Recreation Center</b><span class="sub">March 2026 – August 2026</span></div>
 <ul>
-<li>Oversaw daily operations for a facility serving 400+ members at peak times, enforcing policies while balancing a full academic course load</li>
-<li>Resolved 10+ member concerns weekly and enforced facility policies with professionalism, sharpening conflict-resolution and leadership skills applicable to client relations</li>
+<li>Oversaw daily operations for a facility serving 400+ members at peak times while taking a full course load</li>
+<li>Resolved 10+ member concerns a week and enforced facility policies</li>
 </ul>
 <div class="row"><b>Busser, Hook &amp; Plow Restaurant</b><span class="sub">December 2023 – August 2026</span></div>
 <ul>
-<li>Operated in a high-volume, client-facing restaurant serving 200+ covers nightly, coordinating across front- and back-of-house teams under pressure</li>
-<li>Collaborated closely with servers and kitchen staff to keep service running smoothly, building cross-functional communication and teamwork skills</li>
-</ul>
-<div class="row"><b>Host, Good Stuff Restaurant</b><span class="sub">June 2022 – September 2022</span></div>
-<ul>
-<li>Managed front-of-house operations for 200+ daily guests, building rapport quickly and resolving guest concerns in real time</li>
-<li>Practiced active listening and de-escalation when addressing guest concerns, reinforcing communication skills valuable in client advisory work</li>
+<li>Worked nearly three years in a restaurant serving 200+ covers a night, coordinating between servers and kitchen staff to keep service running smoothly</li>
 </ul>
 
+<h2>Additional Experience</h2>
+<p><b>CBRE Virtual Experience Programs, Forage</b> (July 2026): job simulations in Sales, Commercial Real Estate, and Facilities Management; reviewed rent rolls, built location summaries, and practiced procurement due diligence</p>
+
 <h2>Skills &amp; Interests</h2>
-<p><b>Skills:</b> Excel | PowerPoint | Claude and Claude Code | ChatGPT</p>
+<p><b>Skills:</b> Excel | PowerPoint | Claude Code | Codex | Prospect Research | Lead Scoring | French (conversational)</p>
 <p><b>Interests:</b> Surfing | Weightlifting | Running | Boxing | Traveling | Searching for investment properties</p>
 </body></html>

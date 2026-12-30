@@ -31,10 +31,9 @@ Change the `href` on the "Try the ... demo" link. It is inside the project's `<d
 demo isn't ready.
 
 ## Update the resume
-Edit `resume-src/resume.html` (the public copy: no phone, street address or references), then print it to
+Edit `resume-src/resume.html` (the public copy: no street address or references), then print it to
 `assets/jaiden-crow-resume.pdf` with Edge:
-`msedge --headless=new --no-pdf-header-footer --print-to-pdf=assets\jaiden-crow-resume.pdf resume-src
-esume.html`.
+`msedge --headless=new --no-pdf-header-footer --print-to-pdf=assets\jaiden-crow-resume.pdf resume-src\resume.html`.
 Your original resume in Downloads is never changed.
 
 ## Preview locally
