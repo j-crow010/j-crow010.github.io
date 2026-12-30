@@ -34,6 +34,8 @@ demo isn't ready.
 Edit `resume-src/resume.html` (the public copy: no street address or references), then print it to
 `assets/jaiden-crow-resume.pdf` with Edge:
 `msedge --headless=new --no-pdf-header-footer --print-to-pdf=assets\jaiden-crow-resume.pdf resume-src\resume.html`.
+Then change the date in `?v=...` on the three resume links in `index.html` (search `jaiden-crow-resume.pdf?v=`),
+so browsers fetch the new PDF instead of showing a saved old copy.
 Your original resume in Downloads is never changed.
 
 ## Preview locally
