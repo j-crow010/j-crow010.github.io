@@ -143,11 +143,29 @@ p { margin: 0 0 1rem; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
 
-/* Screenshots: a simple browser frame, one shape for every project */
-.shot { background: var(--card); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; box-shadow: 0 10px 30px rgba(31, 58, 46, .10); }
-.shot::before { content: ""; display: block; height: 22px; border-bottom: 1px solid var(--line);
-  background: radial-gradient(circle at 12px 11px, #e3a07a 4px, transparent 4.5px), radial-gradient(circle at 26px 11px, #e9cf8f 4px, transparent 4.5px), radial-gradient(circle at 40px 11px, #a9c3a6 4px, transparent 4.5px), var(--bg-2); }
-.shot img { width: 100%; aspect-ratio: 16 / 8; object-fit: cover; object-position: top left; border: 0; border-radius: 0; box-shadow: none; }
-.featured .shot img { aspect-ratio: 16 / 9; }
-.shot figcaption { padding: .55rem .85rem .7rem; margin: 0; border-top: 1px solid var(--line); }
-#video .split { margin-top: 1rem; }
+/* Project cards: screenshot full-width on top (flush with the card edges), then a two-column body:
+   name, tags and button on the left; the story on the right. Same structure for every project. */
+.project { padding: 0; overflow: hidden; margin-bottom: 1.75rem; box-shadow: 0 10px 30px rgba(31, 58, 46, .07); }
+.featured { border-top: 0; outline: 2px solid var(--ember); outline-offset: -2px; }
+.project .shot { margin: 0; border: 0; border-radius: 0; box-shadow: none; background: var(--bg-2); border-bottom: 1px solid var(--line); }
+.project .shot::before { content: ""; display: block; height: 26px; border-bottom: 1px solid var(--line);
+  background: radial-gradient(circle at 16px 13px, #e3a07a 4.5px, transparent 5px), radial-gradient(circle at 32px 13px, #e9cf8f 4.5px, transparent 5px),
+              radial-gradient(circle at 48px 13px, #a9c3a6 4.5px, transparent 5px), var(--bg-2); }
+.project .shot img { width: 100%; aspect-ratio: 2.2 / 1; object-fit: cover; object-position: top left; border: 0; border-radius: 0; box-shadow: none; }
+.project .shot figcaption { padding: .5rem 1.25rem; margin: 0; font-size: .82rem; color: var(--ink-2); background: var(--card); border-top: 1px solid var(--line); }
+.p-grid { display: grid; gap: 1.25rem 2.5rem; padding: clamp(1.25rem, 3.5vw, 2.25rem); }
+.p-side h3 { display: flex; align-items: center; gap: .6rem; margin-top: .6rem; }
+.p-side .icon { width: 40px; height: 40px; margin: 0; }
+.p-side .btn { margin-top: 1.1rem; }
+.p-side .disclaimer { margin-top: .9rem; }
+.p-main h4:first-child { margin-top: 0; }
+.p-main p, .p-main ol { margin-bottom: .2rem; }
+.p-main { border-top: 1px solid var(--line); padding-top: 1.1rem; }
+@media (min-width: 760px) {
+  .p-grid { grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); }
+  .p-side { position: sticky; top: 5rem; align-self: start; }
+  .p-main { border-top: 0; padding-top: 0; border-left: 1px solid var(--line); padding-left: 2.5rem; }
+  .p-main { columns: 1; }
+}
+/* About photo: show the whole picture, no letterbox */
+.about-photo img { aspect-ratio: auto; object-fit: initial; background: none; box-shadow: 0 10px 30px rgba(31, 58, 46, .12); }

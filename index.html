@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Jaiden Crow · Cal Poly business student</title>
-  <meta name="description" content="Jaiden Crow is a business student at Cal Poly, graduating May 2028, looking for a Summer 2027 sales or go-to-market internship. He builds AI tools that solve slow, manual problems, like COMPASS.">
+  <meta name="description" content="Jaiden Crow is a business student at Cal Poly, graduating May 2028, looking for a Summer 2027 internship in sales, finance or business. He builds AI tools that solve slow, manual problems, like COMPASS.">
   <link rel="canonical" href="https://j-crow010.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://j-crow010.github.io/">
   <meta property="og:title" content="Jaiden Crow · Cal Poly business student">
-  <meta property="og:description" content="I build AI tools that solve slow, manual problems. Looking for a Summer 2027 internship in sales or go-to-market.">
+  <meta property="og:description" content="I build AI tools that solve slow, manual problems. Looking for a Summer 2027 internship in sales, finance or business.">
   <meta property="og:image" content="https://j-crow010.github.io/assets/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -41,7 +41,7 @@
       <div class="wrap">
         <p class="eyebrow">Cal Poly San Luis Obispo · Class of 2028</p>
         <h1 id="hero-title">Jaiden Crow</h1>
-        <p class="lede">Business student at Cal Poly, graduating May 2028. I build AI tools that solve slow, manual problems. Looking for a Summer 2027 internship in sales or go-to-market.</p>
+        <p class="lede">Business student at Cal Poly, graduating May 2028. I build AI tools that solve slow, manual problems. Looking for a Summer 2027 internship in sales, finance or business.</p>
         <p class="facts">B.S. Business Administration, Finance concentration · Economics minor · Dean's List · 3.5 GPA</p>
         <div class="actions">
           <a class="btn btn-primary" href="#compass">See COMPASS</a>
@@ -61,123 +61,98 @@
         <h2 id="projects-title" class="section-title">Projects</h2>
         <p class="section-note">I built these because I wanted to bring AI into things I care about, like sales, investing and real estate. I designed each project and built it with Claude Code, an AI coding tool. I didn't write every line by hand. I decided what to build, how it should work and what it must never do.</p>
 
-        <!-- 2. COMPASS -->
         <article class="project featured" id="compass" aria-labelledby="compass-title">
-          <div class="project-head">
-            <svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="24" cy="24" r="20"/><circle cx="24" cy="24" r="2"/><path d="M24 7v4M24 37v4M7 24h4M37 24h4"/><path class="needle" d="M30 14 L26 26 L18 34 L22 22 Z"/></svg>
-            <div>
+          <figure class="shot"><img src="assets/compass.jpg" width="1200" height="545" loading="lazy" decoding="async" alt="COMPASS demo home screen. The top card says 'Call Supabase' with a priority score of 72 out of 100, a private funding round filed with the SEC, and an open security role."><figcaption>The COMPASS demo, using public data saved on Dec 28, 2026.</figcaption></figure>
+          <div class="p-grid">
+            <div class="p-side">
               <p class="tags"><span class="status">Working prototype</span><span class="tag">Live demo</span></p>
-              <h3 id="compass-title">COMPASS</h3>
+              <h3 id="compass-title"><svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="24" cy="24" r="20"/><circle cx="24" cy="24" r="2"/><path d="M24 7v4M24 37v4M7 24h4M37 24h4"/><path class="needle" d="M30 14 L26 26 L18 34 L22 22 Z"/></svg>COMPASS</h3>
               <p class="tagline">Which companies to contact first, why now and what to say.</p>
+              <a class="btn btn-primary" href="https://j-crow010.github.io/compass-demo/?intro" target="_blank" rel="noopener">Try the COMPASS demo<span class="sr"> (opens in a new tab)</span></a>
+              <p class="disclaimer">The demo is a saved snapshot of public data.</p>
             </div>
-          </div>
-          <figure class="shot">
-            <img src="assets/compass.jpg" width="1200" height="827" loading="lazy" decoding="async"
-                 alt="COMPASS demo home screen. The top card says 'Call Supabase' with a priority score of 72 out of 100, a private funding round filed with the SEC, and an open security role. Below is a ranked list of other companies.">
-            <figcaption>The COMPASS demo, using public data saved on Dec 28, 2026.</figcaption>
-          </figure>
-          <div class="cols">
-            <div>
+            <div class="p-main">
               <h4>The problem</h4>
               <p>Salespeople who sell to startups spend hours deciding which companies are worth a call.</p>
               <h4>How it works</h4>
-              <ol class="steps">
-                <li>Add companies by name or website.</li>
-                <li>COMPASS checks 26 free public sources on each one and keeps only events it can verify.</li>
-                <li>You get a ranked list with a priority score out of 100, the reasons, and a drafted first message.</li>
-              </ol>
-            </div>
-            <div>
+              <ol class="steps"><li>Add companies by name or website.</li><li>COMPASS checks 26 free public sources on each one and keeps only events it can verify.</li><li>You get a ranked list with a priority score out of 100, the reasons, and a drafted first message.</li></ol>
               <h4>My role</h4>
               <p>I designed it and built it with Claude Code. It started as a tool for my own internship networking, then I rebuilt it for salespeople.</p>
               <h4>What I learned</h4>
               <p>A score is only useful if people can check it, so every point shows its source.</p>
               <h4>Limits</h4>
-              <p>The score ranks accounts. It doesn't predict who will buy. COMPASS drafts messages but never sends them. The demo is a saved snapshot.</p>
-              <a class="btn btn-primary" href="https://j-crow010.github.io/compass-demo/?intro" target="_blank" rel="noopener">Try the COMPASS demo<span class="sr"> (opens in a new tab)</span></a>
+              <p>The score ranks accounts. It doesn't predict who will buy. COMPASS drafts messages but never sends them.</p>
+
             </div>
           </div>
         </article>
-
-        <!-- 3. BREAKLINE -->
         <article class="project" id="breakline" aria-labelledby="breakline-title">
-          <div class="split">
-            <div>
+          <figure class="shot"><img src="assets/breakline.jpg" width="1229" height="539" loading="lazy" decoding="async" alt="Breakline demo analysis of a fictional Torrance duplex: $161,000 upfront cash, a 3.0% cap rate, negative monthly cash flow, and the break line chart marking the $10,388 rent needed to break even."><figcaption>The Breakline demo with a fictional sample property.</figcaption></figure>
+          <div class="p-grid">
+            <div class="p-side">
               <p class="tags"><span class="status">Working prototype</span><span class="tag">Research tool · sample data</span></p>
               <h3 id="breakline-title">Breakline</h3>
               <p class="tagline">Rental property analysis for the South Bay of Los Angeles.</p>
+              <a class="btn btn-primary" href="demos/breakline.html" target="_blank" rel="noopener">Try the Breakline demo<span class="sr"> (opens in a new tab)</span></a>
+              <p class="disclaimer">A research tool, not financial advice. The demo uses fictional properties.</p>
+            </div>
+            <div class="p-main">
               <h4>The problem</h4>
               <p>Listing sites show a price. They don't show the cash you need upfront or whether the rent covers the costs.</p>
               <h4>How it works</h4>
-              <ol class="steps">
-                <li>Enter a property, import a file or paste listing text.</li>
-                <li>Review every assumption. Each one says where it came from.</li>
-                <li>See monthly cash flow, the rent needed to break even, a downside case and an Excel workbook.</li>
-              </ol>
+              <ol class="steps"><li>Enter a property, import a file or paste listing text.</li><li>Review every assumption. Each one says where it came from.</li><li>See monthly cash flow, the rent needed to break even, a downside case and an Excel workbook.</li></ol>
               <h4>My role</h4>
               <p>My brother started looking for his first property, so I designed Breakline to help him and built it with Claude Code.</p>
               <h4>What I learned</h4>
               <p>A missing number should stay missing. Turning it into $0 makes a bad deal look good.</p>
-              <p class="disclaimer">A research tool, not financial advice. The demo uses fictional properties.</p>
-              <a class="btn btn-primary" href="demos/breakline.html" target="_blank" rel="noopener">Try the Breakline demo<span class="sr"> (opens in a new tab)</span></a>
+
             </div>
-            <figure class="shot">
-              <img src="assets/breakline.jpg" width="768" height="337" loading="lazy" decoding="async"
-                   alt="Breakline demo analysis of a fictional Torrance duplex, showing $161,000 upfront cash, a 3.0% cap rate, a negative monthly cash flow and the start of the break line chart.">
-              <figcaption>The Breakline demo with a fictional sample property.</figcaption>
-            </figure>
           </div>
         </article>
-
-        <!-- 4. MARKET LENS -->
         <article class="project" id="market-lens" aria-labelledby="ml-title">
-          <div class="split reverse">
-            <figure class="shot">
-              <img src="assets/market-lens.jpg" width="768" height="337" loading="lazy" decoding="async"
-                   alt="Market Lens demo page for Harbor Peak Robotics, a fictional company, with a banner saying the data is made up, a price chart and key numbers.">
-              <figcaption>The Market Lens demo with a fictional sample company.</figcaption>
-            </figure>
-            <div>
+          <figure class="shot"><img src="assets/market-lens.jpg" width="1229" height="539" loading="lazy" decoding="async" alt="Market Lens demo page for Harbor Peak Robotics, a fictional company, with a banner saying the data is made up, a price chart, key numbers and a Capitol Trail score."><figcaption>The Market Lens demo with a fictional sample company.</figcaption></figure>
+          <div class="p-grid">
+            <div class="p-side">
               <p class="tags"><span class="status">Early prototype</span><span class="tag">Research tool · sample data</span></p>
               <h3 id="ml-title">Market Lens</h3>
               <p class="tagline">Public company research in one place.</p>
+              <a class="btn btn-primary" href="demos/market-lens.html" target="_blank" rel="noopener">Try the Market Lens demo<span class="sr"> (opens in a new tab)</span></a>
+              <p class="disclaimer">A research and learning tool, not financial advice. It can't place real trades. The demo uses a fictional company.</p>
+            </div>
+            <div class="p-main">
               <h4>The problem</h4>
               <p>Company filings, news and congressional stock disclosures live on different sites.</p>
               <h4>How it works</h4>
-              <ol class="steps">
-                <li>Search a company or ticker.</li>
-                <li>Read a brief where every claim links to its source, plus congressional disclosures.</li>
-                <li>Check a trade idea against simple rules, and practice with simulated trades only.</li>
-              </ol>
+              <ol class="steps"><li>Search a company or ticker.</li><li>Read a brief where every claim links to its source, plus congressional disclosures.</li><li>Check a trade idea against simple rules, and practice with simulated trades only.</li></ol>
               <h4>My role</h4>
               <p>I was curious how AI could help with investing. I designed it and built it with Claude Code by joining two of my earlier projects, Capitol Trail and Trading Command Center.</p>
               <h4>What I learned</h4>
               <p>AI is most useful when it shows its sources and separates facts from opinions.</p>
-              <p class="disclaimer">A research and learning tool, not financial advice. It can't place real trades. The demo uses a fictional company.</p>
-              <a class="btn btn-primary" href="demos/market-lens.html" target="_blank" rel="noopener">Try the Market Lens demo<span class="sr"> (opens in a new tab)</span></a>
+
             </div>
           </div>
         </article>
-
-        <!-- 5. AI VIDEO PRODUCTION SYSTEM (write-up only) -->
         <article class="project" id="video" aria-labelledby="video-title">
-          <p class="tags"><span class="status muted">Two-person project</span><span class="tag">Demo with placeholder examples</span></p>
-          <h3 id="video-title">AI Video Production System</h3>
-          <p class="tagline">AI helpers for making short videos, with people in charge.</p>
-          <div class="split">
-            <div>
-              <p>Short videos take a lot of steps. With my teammate Thomas Griffin, I built a crew of nine AI agents using Claude Code. They help spot trends, write a one-page plan, draft and critique scripts, plan each shot with a cost estimate, check every generated clip and write captions.</p>
-              <p>People approve the plan, pick the script, approve the cost and post. The agents never post anything. Most of them are still prototypes.</p>
+          <figure class="shot"><img src="assets/studio-crew.jpg" width="1400" height="614" loading="lazy" decoding="async" alt="AI video demo showing a crew run: the manager agent's one-page brief for a placeholder ad, followed by the writer's hooks."><figcaption>The AI video demo with placeholder examples.</figcaption></figure>
+          <div class="p-grid">
+            <div class="p-side">
+              <p class="tags"><span class="status muted">Two-person project</span><span class="tag">Demo · placeholder examples</span></p>
+              <h3 id="video-title">AI Video Production System</h3>
+              <p class="tagline">AI helpers for making short videos, with people in charge.</p>
+              <a class="btn btn-primary" href="demos/ai-video.html" target="_blank" rel="noopener">Try the AI video demo<span class="sr"> (opens in a new tab)</span></a>
+              <p class="disclaimer">The demo uses placeholder characters and a made-up client to show how the system works.</p>
+            </div>
+            <div class="p-main">
+              <h4>The problem</h4>
+              <p>Short videos take a lot of steps, and generating clips costs money, so a weak script is expensive.</p>
+              <h4>How it works</h4>
+              <ol class="steps"><li>Nine AI agents spot trends, write a one-page plan and draft scripts.</li><li>People approve the plan, pick a script and approve the cost.</li><li>The agents check every clip and write captions. A person posts. The agents never do.</li></ol>
+              <h4>My role</h4>
+              <p>I built the crew with my teammate Thomas Griffin, using Claude Code. Most agents are still prototypes.</p>
               <h4>What I learned</h4>
               <p>Putting people at the approval steps keeps AI fast without letting it spend money or post on its own.</p>
-              <p class="disclaimer">The demo uses placeholder characters and a made-up client to show how the system works.</p>
-              <a class="btn btn-primary" href="demos/ai-video.html" target="_blank" rel="noopener">Try the AI video demo<span class="sr"> (opens in a new tab)</span></a>
+
             </div>
-            <figure class="shot">
-              <img src="assets/studio-crew.jpg" width="768" height="337" loading="lazy" decoding="async"
-                   alt="AI video demo showing the crew run: the manager agent's one-page brief for a placeholder ad, followed by the writer's hooks.">
-              <figcaption>The AI video demo with placeholder examples.</figcaption>
-            </figure>
           </div>
         </article>
       </div>
